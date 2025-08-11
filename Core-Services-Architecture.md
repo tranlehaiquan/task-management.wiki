@@ -1,3 +1,15 @@
+Task Management System
+Build a project management tool with:
+
+User Management Service: Teams, roles, permissions
+
+Project Service: Project CRUD, workspace management
+Task Service: Task lifecycle, assignments, dependencies
+Time Tracking Service: Work logs, reporting
+File Storage Service: Document management, version control
+
+This teaches you about complex data relationships across services and proper API design.
+
 1. API Gateway (Entry Point)
 
 - Single entry point for all client requests
